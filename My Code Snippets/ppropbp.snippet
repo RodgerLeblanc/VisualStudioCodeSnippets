@@ -38,8 +38,12 @@
                 <![CDATA[/// <summary>
 /// <see cref="$property$"/> bindable property.
 /// </summary>
-public static readonly BindableProperty $property$Property =
-    BindableProperty.Create(nameof($property$), typeof($type$), typeof($ownerclass$), defaultValue: $defaultvalue$);
+public static readonly BindableProperty AllowForceFocusOnRenderProperty =
+    BindableProperty.Create(
+        propertyName: nameof($property$),
+        returnType: typeof($type$),
+        declaringType: typeof($ownerclass$),
+        defaultValue: $defaultvalue$);
 
 /// <summary>
 /// Gets or sets the value for $property$. This is a bindable property.
